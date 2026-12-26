@@ -1,0 +1,7 @@
+Clean-copy PASS 2026-12-26: copied publish-724 to fresh /tmp/clean-724, ran nice -n 10 python3 verify.py and verify_second.py, exit 0.
+inputs: N(9)>=8 (TD(10,9)), N(53)>=52 (TD(9,53)), N(54)>=9 (TD(9,54))
+Construction 3 => TD(9,478) => N(478)>=7, table value was 6
+PASS
+Construction-3 improvements over table: [(478, 7, 9, 9, 53, 1, 6)]
+negative controls OK
+PASS
